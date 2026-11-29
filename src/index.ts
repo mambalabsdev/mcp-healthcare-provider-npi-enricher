@@ -214,7 +214,7 @@ server.registerTool(
       "Give NPIs, individual names, organization names, or a taxonomy with a state. Returns one row per provider from the official US NPI Registry with taxonomy, license, practice address and phone, and organization official. Invalid and unmatched lookups are free. Pay per event on Apify: 0.002 USD per provider row.",
     annotations: {
       title: "Enrich healthcare providers from the NPI Registry",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
