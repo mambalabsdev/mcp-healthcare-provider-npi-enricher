@@ -1,0 +1,25 @@
+{
+  "name": "mcp-healthcare-provider-npi-enricher",
+  "version": "1.0.3",
+  "description": "MCP server for Healthcare Provider NPI Enricher. Turn NPIs or provider names into NPI Registry records with taxonomy and practice address. Runs on Apify. Clay-ready output.",
+  "mcpServers": {
+    "mcp-healthcare-provider-npi-enricher": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-healthcare-provider-npi-enricher"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
