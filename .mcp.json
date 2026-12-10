@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-healthcare-provider-npi-enricher"
+        "@mambalabsdev/mcp-healthcare-provider-npi-enricher@1.0.3"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"

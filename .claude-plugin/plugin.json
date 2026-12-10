@@ -1,0 +1,47 @@
+{
+  "name": "mamba-healthcare-provider-npi-enricher",
+  "displayName": "Healthcare Provider NPI Enricher",
+  "version": "1.0.3",
+  "description": "MCP server for Healthcare Provider NPI Enricher. Turn NPIs or provider names into NPI Registry records with taxonomy and practice address. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/healthcare-provider-npi-enricher",
+  "repository": "https://github.com/mambalabsdev/mcp-healthcare-provider-npi-enricher",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "npi",
+    "nppes",
+    "healthcare",
+    "provider",
+    "enrichment"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/healthcare-provider-npi-enricher",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-healthcare-provider-npi-enricher/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-healthcare-provider-npi-enricher": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-healthcare-provider-npi-enricher@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
