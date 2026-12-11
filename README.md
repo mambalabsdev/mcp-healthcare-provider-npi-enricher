@@ -90,6 +90,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `postal_code` | string | no | 5 or 9 digit postal code, with a trailing * after 2 or more digits as a wildcard. |
 | `provider_type` | string | no | For the taxonomy, city, or postal code search: both (default), individual, or organization. |
 | `max_results_per_lookup` | number | no | Provider rows per name or search, from 1 to 1200. Default 25. The registry serves at most 1200 records per search. |
+| `check_oig_exclusions` | string | no | true or false (default). true screens each provider against the HHS OIG List of Excluded Individuals/Entities (LEIE) in the same run: oig_excluded is true on an NPI match, and a name and state match is marked name_and_state to confirm. The price is the same. |
 | `max_charge_usd` | string | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
