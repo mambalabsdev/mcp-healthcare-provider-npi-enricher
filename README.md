@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs Healthcare Provider NPI Enricher actor on Apify. Turn NPIs or provider names into NPI Registry records.
 
+![Healthcare Provider NPI Enricher output sample](docs/screenshots/healthcare-provider-npi-enricher.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
