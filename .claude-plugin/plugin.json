@@ -1,7 +1,7 @@
 {
   "name": "mamba-healthcare-provider-npi-enricher",
   "displayName": "Healthcare Provider NPI Enricher",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "MCP server for Healthcare Provider NPI Enricher. Turn NPIs or provider names into NPI Registry records with taxonomy and practice address. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
@@ -37,7 +37,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-healthcare-provider-npi-enricher@1.0.3"
+        "@mambalabsdev/mcp-healthcare-provider-npi-enricher@1.0.5"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
